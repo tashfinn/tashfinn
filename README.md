@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=I+build+fast%2C+modern+websites+and+web+apps;Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+TypeScript+%E2%80%A2+WordPress;AI-powered+tools%3A+Chrome+extensions+%26+VS+Code+extensions;Open+to+full-time+roles+and+freelance+projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=I+build+fast%2C+modern+websites+and+web+apps;Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+TypeScript+%E2%80%A2+WordPress;AI-powered+tools%3A+Chrome+extensions+%26+VS+Code+extensions;Open+to+full-time%2C+remote+and+freelance+work" alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,11 +23,11 @@
 ### 👋 About Me
 
 - 🎓 **Computer Science & Engineering** student at **East West University** (2022 – 2026), Dhaka, Bangladesh
-- 💼 **Freelance web developer** building WordPress / WooCommerce stores, business websites and portfolios for local and international clients, including SEO
-- 🛡️ Built **[DarkSight](https://github.com/tashfinn/DarkSight)**, an AI-powered Chrome extension now live on the **Chrome Web Store**
-- 🤖 Love building **AI-powered developer tools**: LLMs, local models (Ollama) and the Gemini API
+- 💼 **Freelance web developer** building WordPress / WooCommerce stores, business websites and portfolios for local and international clients
+- 🛡️ Published **[DarkSight](https://github.com/tashfinn/DarkSight)** on the **Chrome Web Store** and **[CodeMentor](https://github.com/tashfinn/CodeMentor)** on the **VS Code Marketplace**
+- 🤖 Build **AI-powered tools** with LLM APIs and local models, and ship faster with AI coding tools like **Claude Code**, **Codex** and **Antigravity**
 - 🎨 Led creative direction for the **East West University Computer Programming Club** as Creative Secretary
-- 📫 **Open to** full-time software / web developer roles and freelance projects. Let's talk: **mwtsfn@gmail.com**
+- 📫 **Open to** full-time software / web developer roles (on-site or **remote**) and freelance projects. Let's talk: **mwtsfn@gmail.com**
 
 ---
 
@@ -43,20 +43,21 @@
     </td>
     <td width="50%" valign="top">
       <h4>🧑‍🏫 <a href="https://github.com/tashfinn/CodeMentor">CodeMentor</a></h4>
-      VS Code extension that works as an <b>AI coding tutor</b> right inside the editor, helping students learn to code with the Google Gemini API.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      VS Code extension that works as a <b>Socratic AI coding tutor</b>. Instead of handing out answers, it checks understanding of pasted code, asks students to explain it back and reveals hints step by step.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/LLM%20API-412991?style=flat-square" /><br/>
+      <a href="https://marketplace.visualstudio.com/items?itemName=CodeMentorAI.codementor-learning-assistant">🧩 VS Code Marketplace</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>💨 <a href="https://github.com/tashfinn/VaporHub">Vapor Hub</a> <sub>· client project</sub></h4>
-      Online shop for a <b>Dubai-based</b> retail business, built on WordPress and WooCommerce with a <b>custom theme</b>, product catalog and card payments. I also handle the store's <b>SEO</b>.<br/><br/>
-      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" /> <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/SEO%20(Rank%20Math)-1E88E5?style=flat-square" />
+      Online shop for a <b>Dubai-based</b> retail business, built on WordPress and WooCommerce with a <b>custom theme</b>, product catalog and card payments.<br/><br/>
+      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" /> <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <br/><a href="https://vaporhub.ae">🌐 vaporhub.ae</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🛒 <a href="https://github.com/tashfinn/AARO">AARO Store</a> <sub>· my own business</sub></h4>
-      My own online lifestyle shop in Bangladesh, built end to end: storefront, admin panel, offers, coupons, orders, customer accounts and a <b>scheduled ShopBase catalog sync</b>.<br/><br/>
+      <h4>🛒 <a href="https://github.com/tashfinn/AARO">AARO Store</a> <sub>· client project</sub></h4>
+      Online lifestyle store for a Bangladesh retail client, built end to end: storefront, admin panel, offers, coupons, orders, customer accounts and a <b>scheduled ShopBase catalog sync</b>.<br/><br/>
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
       <a href="https://aarostore.vercel.app">🌐 Live site</a>
     </td>
@@ -78,7 +79,8 @@
     <td width="50%" valign="top">
       <h4>🎓 <a href="https://github.com/tashfinn/ewu-connected">EWU ConnectED</a></h4>
       Full-stack platform for East West University students and faculty to share academic content, communicate and stay up to date, with secure login and media uploads.<br/><br/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
+      <a href="https://ewu-connected.vercel.app">🌐 Live demo</a>
     </td>
     <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/tashfinn/mindquery">MindQuery</a></h4>
@@ -112,7 +114,7 @@
 
 | Role | Organization | Duration |
 | :--- | :--- | :--- |
-| 💻 **Freelance Web Developer** | Self-employed: Vapor Hub (Dubai), Lumiere, Tonmoy Photography | *2026 – Present* |
+| 💻 **Freelance Web Developer** | Self-employed: Vapor Hub (Dubai), AARO, Lumiere, Tonmoy Photography | *2026 – Present* |
 | 🎨 **Creative Secretary** | East West University Computer Programming Club | *Oct 2025 – Sep 2026* |
 | 🖥️ **E-Learning Coordinator** | Utsho Academic & Exam Care | *Oct 2025 – Apr 2026* |
 | 📋 **Sub-Executive** | East West University Computer Programming Club | *May 2024 – Oct 2025* |
@@ -126,8 +128,6 @@
 | Degree | Institution | Years |
 | :--- | :--- | :--- |
 | **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *2022 – 2026* |
-
-🏆 **100% tuition-free Merit Scholarship**, East West University (Fall 2022 – Summer 2026), awarded for GPA 5.00 in both SSC and HSC
 
 </div>
 
@@ -151,12 +151,17 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+**AI & LLM**<br/>
+<img src="https://img.shields.io/badge/LLM%20API%20Integration-412991?style=flat-square" />
 <img src="https://img.shields.io/badge/Ollama%20(local%20LLMs)-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20%26%20Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
+
+**Platforms & Tools**<br/>
 <img src="https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
 <img src="https://img.shields.io/badge/VS%20Code%20Extensions-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
-<img src="https://img.shields.io/badge/SEO%20(Rank%20Math)-1E88E5?style=flat-square" />
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
 <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
 <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" />
@@ -183,7 +188,7 @@
 
 <div align="center">
 
-I'm available for **full-time roles**, **internships** and **freelance projects**: business websites, WordPress sites, e-commerce stores, portfolios and custom web apps.
+I'm available for **full-time roles**, **remote work**, **internships** and **freelance projects**: business websites, WordPress sites, e-commerce stores, portfolios and custom web apps.
 
 <a href="https://tashfinn.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/tashfinn/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
