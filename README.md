@@ -1,21 +1,108 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Miftahul%20Islam%20Tashfin!&fontSize=40&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=55&descAlign=62" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Miftahul%20Islam%20Tashfin&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Software%20Engineer%20%E2%80%A2%20Freelance%20Web%20Developer&descSize=18&descAlignY=56" alt="Miftahul Islam Tashfin" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Software+Engineering+Major+@+East+West+University;Passionate+about+Full-Stack+Development;Always+Learning+%26+Building+Impactful+Solutions;Tech+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=I+build+fast%2C+modern+websites+and+web+apps;Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+TypeScript+%E2%80%A2+WordPress;AI-powered+tools%3A+Chrome+extensions+%26+VS+Code+extensions;Open+to+full-time+roles+and+freelance+projects" alt="Typing SVG" />
   </a>
 </div>
 
-<br/>
-
 <div align="center">
 
-> **“I thrive on learning, building, and collaborating on projects that bridge innovation and real-world impact.”**
+<a href="https://tashfinn.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-tashfinn.github.io-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tashfinn/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-tashfinn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mwtsfn@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Status-Open%20to%20work-22C55E?style=for-the-badge" />
 
 </div>
+
+---
+
+### 👋 About Me
+
+- 🎓 **Computer Science & Engineering** student at **East West University** (2022 – 2026), Dhaka, Bangladesh
+- 💼 **Freelance web developer** building WordPress / WooCommerce stores, business websites and portfolios for local and international clients, including SEO
+- 🛡️ Built **[DarkSight](https://github.com/tashfinn/DarkSight)**, an AI-powered Chrome extension now live on the **Chrome Web Store**
+- 🤖 Love building **AI-powered developer tools**: LLMs, local models (Ollama) and the Gemini API
+- 🎨 Led creative direction for the **East West University Computer Programming Club** as Creative Secretary
+- 📫 **Open to** full-time software / web developer roles and freelance projects. Let's talk: **mwtsfn@gmail.com**
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://github.com/tashfinn/DarkSight">DarkSight</a></h4>
+      AI-powered Chrome extension that detects and neutralizes <b>dark patterns</b> on shopping sites and blocks ads and trackers. Combines regex heuristics, DOM analysis, LLMs and vision models (local Ollama or cloud AI).<br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Manifest%20V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /><br/>
+      <a href="https://chromewebstore.google.com/detail/darksight/mnnemhahgmgloihobklbafgkjalkhddj">🌐 Chrome Web Store</a> · <a href="https://youtu.be/QvUhCnfi37M">▶️ Demo video</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧑‍🏫 <a href="https://github.com/tashfinn/CodeMentor">CodeMentor</a></h4>
+      VS Code extension that works as an <b>AI coding tutor</b> right inside the editor, helping students learn to code with the Google Gemini API.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💨 <a href="https://github.com/tashfinn/VaporHub">Vapor Hub</a> <sub>· client project</sub></h4>
+      Online shop for a <b>Dubai-based</b> retail business, built on WordPress and WooCommerce with a <b>custom theme</b>, product catalog and card payments. I also handle the store's <b>SEO</b>.<br/><br/>
+      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" /> <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/SEO%20(Rank%20Math)-1E88E5?style=flat-square" />
+      <br/><a href="https://vaporhub.ae">🌐 vaporhub.ae</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛒 <a href="https://github.com/tashfinn/AARO">AARO Store</a> <sub>· my own business</sub></h4>
+      My own online lifestyle shop in Bangladesh, built end to end: storefront, admin panel, offers, coupons, orders, customer accounts and a <b>scheduled ShopBase catalog sync</b>.<br/><br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
+      <a href="https://aarostore.vercel.app">🌐 Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛍️ <a href="https://github.com/tashfinn/Lumiere">Lumiere</a> <sub>· client project</sub></h4>
+      Full-stack e-commerce platform built for a client, with a modern storefront (search, filters, offers, cart, checkout) and a complete <b>admin back office</b>.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>📸 <a href="https://github.com/tashfinn/Photography-Showcase">Tonmoy Photography</a> <sub>· client project</sub></h4>
+      Cinematic photography portfolio for a professional photographer, with a secure <b>moderator dashboard</b> for drag-and-drop uploads, categories and featured work.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" /><br/>
+      <a href="https://tonmoyphotography.com">🌐 tonmoyphotography.com</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 <a href="https://github.com/tashfinn/ewu-connected">EWU ConnectED</a></h4>
+      Full-stack platform for East West University students and faculty to share academic content, communicate and stay up to date, with secure login and media uploads.<br/><br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/tashfinn/mindquery">MindQuery</a></h4>
+      Fast, serverless quiz app with randomized questions, a live timer, dark mode and a <b>global leaderboard</b>. Auto-deploys from GitHub to Vercel.<br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL%20(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" /><br/>
+      <a href="https://mindquery.vercel.app">🌐 Play it</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>➕ More projects</b></summary>
+<br/>
+
+| Project | What it is | Tech |
+| :--- | :--- | :--- |
+| ⭕ [TicTacToe Online](https://github.com/tashfinn/TicTacToe-Online) · [play](https://tictactoe-tashfin.vercel.app/) | Real-time multiplayer game; web players can play against the Java desktop app | Node.js, WebSockets, Java Swing |
+| 🚦 [Adaptive Traffic Control Simulation](https://github.com/tashfinn/Adaptive-Traffic-Control-Simulation) | Simulation of adaptive traffic signal control at intersections | Python |
+| 🎣 [OpenGL Fishing Game](https://github.com/tashfinn/OpenGL-Fishing-Game) | 3D fishing game with lighting, textures, scoring and music | C++, OpenGL |
+| 🌐 [EastwestMart Network Design](https://github.com/tashfinn/EastwestMart-Network-Design) | Full network design for the EastwestMart retail business | Cisco Packet Tracer |
+| 🏫 [University Network](https://github.com/tashfinn/University-Network) | Five-campus university network with subnets, OSPF, DHCP and DNS | Cisco Packet Tracer |
+| 🩸 [Blood Donor Manager](https://github.com/tashfinn/Blood-Donor-Manager) | Android app to manage blood donors and requests | Java, Android |
+
+</details>
 
 ---
 
@@ -25,61 +112,86 @@
 
 | Role | Organization | Duration |
 | :--- | :--- | :--- |
-| 🎨 **Creative Secretary** | East West University Computer Programming Club | *Oct 2025 - Present* |
-| 📋 **Sub-Executive** | East West University Computer Programming Club | *May 2024 - Oct 2025* |
-| 💻 **E-Learning Coordinator** | Utsho Academic & Exam Care | *Oct 2025 - Apr 2026* |
+| 💻 **Freelance Web Developer** | Self-employed: Vapor Hub (Dubai), Lumiere, Tonmoy Photography | *2026 – Present* |
+| 🎨 **Creative Secretary** | East West University Computer Programming Club | *Oct 2025 – Sep 2026* |
+| 🖥️ **E-Learning Coordinator** | Utsho Academic & Exam Care | *Oct 2025 – Apr 2026* |
+| 📋 **Sub-Executive** | East West University Computer Programming Club | *May 2024 – Oct 2025* |
 
 </div>
 
----
-
-### 🛠 Tech Stack & Skills
+### 🎓 Education
 
 <div align="center">
 
-| Category | Technologies |
-| :---: | :--- |
-| **👨‍💻 Programming Languages** | <img src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black" /> <img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <br> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> |
-| **🌐 Web & Frameworks** | <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <br> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" /> |
-| **🗄️ Databases & Cloud** | <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> |
-| **🎨 Design & Tools** | <img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /> <img src="https://img.shields.io/badge/-UI%2FUX%20Design-FF007F?style=flat-square&logo=figma&logoColor=white" /> <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /> <br> <img src="https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" /> <img src="https://img.shields.io/badge/-AutoCAD-FF0000?style=flat-square&logo=autodesk&logoColor=white" /> <img src="https://img.shields.io/badge/-draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white" /> <img src="https://img.shields.io/badge/-Tinkercad-12ADEB?style=flat-square&logo=autodesk&logoColor=white" /> <img src="https://img.shields.io/badge/-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /> <br> <img src="https://img.shields.io/badge/-Visual%20Paradigm-D2222D?style=flat-square&logo=visual-paradigm&logoColor=white" /> |
+| Degree | Institution | Years |
+| :--- | :--- | :--- |
+| **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *2022 – 2026* |
+
+🏆 **100% tuition-free Merit Scholarship**, East West University (Fall 2022 – Summer 2026), awarded for GPA 5.00 in both SSC and HSC
 
 </div>
 
 ---
 
-### 📂 Featured Projects
+### 🛠️ Tech Stack & Skills
 
-* 🎓 <a href="https://github.com/tashfinn/ewu-connected" target="_blank">**EWU ConnectED**</a> - A platform to connect all the students of East West University.
-* 🛍️ <a href="https://github.com/tashfinn/Lumiere" target="_blank">**Lumiere**</a> - A modern E-Commerce platform built with web technologies.
-* 📚 <a href="https://github.com/tashfinn/Utsho-App" target="_blank">**Utsho App**</a> - Utsho Coaching Management System.
-* 📸 <a href="https://github.com/tashfinn/Tonmoy-Photography" target="_blank">**Tonmoy Photography**</a> - A portfolio and booking website designed for Tonmoy Photography.
-* 🌑 <a href="https://github.com/tashfinn/DarkSight" target="_blank">**DarkSight**</a> - A browser extension to detect and countermeasure the dark patterns from e-commerce websites.
-* ⭕ <a href="https://github.com/tashfinn/TicTacToe-Online" target="_blank">**TicTacToe Online**</a> - A real-time multiplayer Tic Tac Toe game featuring both a Web Version and a Standalone Java Desktop App.
-* 🧠 <a href="https://github.com/tashfinn/mindquery" target="_blank">**MindQuery**</a> - A modern, blazing-fast, and responsive quiz application featuring a completely serverless architecture using Vercel and Neon PostgreSQL.
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,c,php,html,css&perline=9" />
+
+**Frontend & Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,express,fastapi,wordpress&perline=9" />
+
+**Databases, Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,vercel,git,github,linux&perline=9" />
+
+**Design & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=figma,vscode,androidstudio,maven&perline=9" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama%20(local%20LLMs)-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code%20Extensions-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
+<img src="https://img.shields.io/badge/SEO%20(Rank%20Math)-1E88E5?style=flat-square" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+<img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" />
+<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white" />
+<img src="https://img.shields.io/badge/UI%2FUX%20Design-FF007F?style=flat-square&logo=figma&logoColor=white" />
+
+</div>
 
 ---
 
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=tashfinn&show_icons=true&theme=react&hide_border=true&ring_color=61DAFB" alt="Tashfin's GitHub Stats" height="195" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tashfinn&layout=compact&theme=react&hide_border=true" alt="Top Languages" height="195" />
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=tashfinn&theme=react&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=tashfinn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tashfinn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=tashfinn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 📫 Connect with me
+### 📫 Let's Work Together
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/tashfinn/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+I'm available for **full-time roles**, **internships** and **freelance projects**: business websites, WordPress sites, e-commerce stores, portfolios and custom web apps.
+
+<a href="https://tashfinn.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tashfinn/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mwtsfn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.facebook.com/FinnX5/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 <a href="https://www.instagram.com/m_tashfin/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=mwtsfn@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://tashfinn.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+<!-- FIVERR: add a Fiverr badge here once the profile is live -->
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%" />
