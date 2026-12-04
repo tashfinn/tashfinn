@@ -176,8 +176,8 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=tashfinn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tashfinn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tashfinn&theme=tokyonight" alt="GitHub Stats" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tashfinn&theme=tokyonight" alt="Top Languages" height="170" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=tashfinn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
