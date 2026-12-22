@@ -76,6 +76,14 @@
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🩺 <a href="https://github.com/tashfinn/shusthoshathi-ai">ShusthoShathi AI</a> <sub>· team project</sub></h4>
+      Bilingual (Bangla and English) web app that helps one caregiver manage a whole family's medicines, doctor visits, health profiles and emergency contacts. Its <b>non-diagnostic AI assistant</b> runs safety checks before the model and sends recognised emergencies to the national helplines. A working prototype by a team of five; I managed the project and built the prototype.<br/><br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/LLM%20API-412991?style=flat-square" /><br/>
+      <a href="https://shusthoshathi.vercel.app">🌐 Live demo</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🎓 <a href="https://github.com/tashfinn/ewu-connected">EWU ConnectED</a></h4>
       Full-stack platform for East West University students and faculty to share academic content, communicate and stay up to date, with secure login and media uploads.<br/><br/>
