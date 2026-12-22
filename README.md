@@ -22,7 +22,7 @@
 
 ### 👋 About Me
 
-- 🎓 **Computer Science & Engineering** student at **East West University** (2022 – 2026), Dhaka, Bangladesh
+- 🎓 **Computer Science & Engineering** graduate of **East West University** (2022 – Dec 2026), Dhaka, Bangladesh
 - 💼 **Freelance web developer** building WordPress / WooCommerce stores, business websites and portfolios for local and international clients
 - 🛡️ Published **[DarkSight](https://github.com/tashfinn/DarkSight)** on the **Chrome Web Store** and **[CodeMentor](https://github.com/tashfinn/CodeMentor)** on the **VS Code Marketplace**
 - 🤖 Build **AI-powered tools** with LLM APIs and local models, and ship faster with AI coding tools like **Claude Code**, **Codex** and **Antigravity**
@@ -51,7 +51,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>💨 <a href="https://github.com/tashfinn/VaporHub">Vapor Hub</a> <sub>· client project</sub></h4>
-      Online shop for a <b>Dubai-based</b> retail business, built on WordPress and WooCommerce with a <b>custom theme</b>, product catalog and card payments.<br/><br/>
+      Online shop for a <b>Dubai-based</b> retail business, built on WordPress and WooCommerce with a <b>custom theme</b>, product catalog, WhatsApp ordering and cash or card on delivery.<br/><br/>
       <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" /> <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <br/><a href="https://vaporhub.ae">🌐 vaporhub.ae</a>
     </td>
@@ -123,7 +123,7 @@
 
 | Role | Organization | Duration |
 | :--- | :--- | :--- |
-| 💻 **Freelance Web Developer** | Self-employed: Vapor Hub (Dubai), AARO, Lumiere, Tonmoy Photography | *2026 – Present* |
+| 💻 **Freelance Web Developer** | Self-employed: Vapor Hub (Dubai), AARO, Lumiere, Tonmoy Photography | *Apr 2026 – Present* |
 | 🎨 **Creative Secretary** | East West University Computer Programming Club | *Oct 2025 – Sep 2026* |
 | 🖥️ **E-Learning Coordinator** | Utsho Academic & Exam Care | *Oct 2025 – Apr 2026* |
 | 📋 **Sub-Executive** | East West University Computer Programming Club | *May 2024 – Oct 2025* |
@@ -136,7 +136,7 @@
 
 | Degree | Institution | Years |
 | :--- | :--- | :--- |
-| **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *2022 – 2026* |
+| **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *2022 – Dec 2026* |
 
 </div>
 
@@ -197,7 +197,7 @@
 
 <div align="center">
 
-I'm available for **full-time roles**, **remote work**, **internships** and **freelance projects**: business websites, WordPress sites, e-commerce stores, portfolios and custom web apps.
+I'm available for **full-time roles**, **remote work** and **freelance projects**: business websites, WordPress sites, e-commerce stores, portfolios and custom web apps.
 
 <a href="https://tashfinn.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/tashfinn/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
