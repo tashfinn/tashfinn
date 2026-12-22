@@ -66,7 +66,8 @@
     <td width="50%" valign="top">
       <h4>🛍️ <a href="https://github.com/tashfinn/Lumiere">Lumiere</a> <sub>· client project</sub></h4>
       Full-stack e-commerce platform built for a client, with a modern storefront (search, filters, offers, cart, checkout) and a complete <b>admin back office</b>.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
+      <a href="https://www.lumiereog.com/">🌐 lumiereog.com</a>
     </td>
     <td width="50%" valign="top">
       <h4>📸 <a href="https://github.com/tashfinn/Photography-Showcase">Tonmoy Photography</a> <sub>· client project</sub></h4>
