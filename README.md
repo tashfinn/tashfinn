@@ -22,7 +22,7 @@
 
 ### 👋 About Me
 
-- 🎓 **Computer Science & Engineering** graduate of **East West University** (2022 – Dec 2026), Dhaka, Bangladesh
+- 🎓 **Computer Science & Engineering** graduate of **East West University** (Oct 2022 – Dec 2026), Dhaka, Bangladesh
 - 💼 **Freelance web developer** building WordPress / WooCommerce stores, business websites and portfolios for local and international clients
 - 🛡️ Published **[DarkSight](https://github.com/tashfinn/DarkSight)** on the **Chrome Web Store** and **[CodeMentor](https://github.com/tashfinn/CodeMentor)** on the **VS Code Marketplace**
 - 🤖 Build **AI-powered tools** with LLM APIs and local models, and ship faster with AI coding tools like **Claude Code**, **Codex** and **Antigravity**
@@ -136,7 +136,7 @@
 
 | Degree | Institution | Years |
 | :--- | :--- | :--- |
-| **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *2022 – Dec 2026* |
+| **B.Sc. in Computer Science & Engineering** | East West University, Dhaka | *Oct 2022 – Dec 2026* |
 
 </div>
 
